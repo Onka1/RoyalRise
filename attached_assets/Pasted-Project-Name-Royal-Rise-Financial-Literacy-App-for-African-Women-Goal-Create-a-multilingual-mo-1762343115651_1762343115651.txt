@@ -1,0 +1,116 @@
+Project Name: Royal Rise — Financial Literacy App for African Women
+
+Goal:
+Create a multilingual, mobile-first MVP app that teaches saving, budgeting, and investing through short lessons, daily tips, gamification, and mentorship. The design must feel elegant, empowering, and simple to use.
+
+App Overview
+
+The app will have:
+
+A multilingual onboarding screen with affirmations and language selection
+
+A dashboard that tracks savings goals and shows quick links to key tools
+
+Four main navigation tabs: Learn, Grow, Connect, My Journey
+
+Modules for Savings Challenge, Budgeting Tool, and Mentorship
+
+Design Requirements
+
+Color Palette:
+
+Dark Purple #3B0A57 (backgrounds)
+
+Vibrant Orange #FF6F00 (CTAs and icons)
+
+Soft White #F9F9F9 (text and highlights)
+
+Typography:
+
+Headings: Bold serif font
+
+Body: Clean sans-serif font
+
+Layout:
+
+Modern, minimal cards with soft shadows
+
+African geometric background patterns
+
+Smooth transitions and clear spacing
+
+Tone: Regal, empowering, and accessible
+
+Core Features to Build
+
+Onboarding Screen
+
+Select language (English, Zulu, Swahili, French, Arabic, Hausa)
+
+Display affirmation messages like “You are worthy of wealth.”
+
+Simple start button → navigates to dashboard
+
+Dashboard
+
+Progress bar showing user’s savings goal
+
+Motivational quote section
+
+Quick links: Savings Challenge, Budgeting, Mentorship
+
+Learn Tab
+
+Weekly articles list
+
+Short video or audio lessons (dummy links for now)
+
+Option to mark lessons as completed
+
+Grow Tab
+
+Savings Challenge: User sets saving goal and tracks progress
+
+Quizzes: Basic yes/no or multiple-choice questions
+
+Badges for completing challenges
+
+Connect Tab
+
+List of mentors or success stories (use mock data)
+
+Option to send a “request mentorship” prompt
+
+My Journey Tab
+
+Displays completed lessons, badges, and savings progress summary
+
+Technical Requirements
+
+Framework: React Native or Flutter
+
+Navigation: Bottom tab navigation
+
+Data Storage: Local (for now) using SQLite or mock JSON
+
+Backend (placeholder setup): Firebase config template (Auth + Firestore ready)
+
+Localization: Use i18next or Flutter Intl to support multiple languages
+
+Gamification: Track user points or badges in local state
+
+UI Components to Include
+
+Splash/onboarding screen
+
+Dashboard card layout
+
+Progress bar component
+
+Lesson card (title, duration, progress checkmark)
+
+Quiz modal (MCQs)
+
+Mentorship card
+
+Bottom tab navigation
